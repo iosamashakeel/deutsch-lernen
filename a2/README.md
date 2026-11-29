@@ -23,3 +23,8 @@ Nach A2 kann ich:
 | 6 | Nebensätze mit weil, dass, wenn | Medien & Kommunikation |
 
 *Inhalt in Arbeit — kommt in den nächsten Wochen.* 🚧
+
+## 📚 Inhalt
+
+### Grammatik
+1. [Perfekt — regelmäßige Verben](grammatik/01-perfekt-regelmaessig.md)
