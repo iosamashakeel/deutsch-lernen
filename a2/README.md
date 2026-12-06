@@ -28,3 +28,4 @@ Nach A2 kann ich:
 
 ### Grammatik
 1. [Perfekt — regelmäßige Verben](grammatik/01-perfekt-regelmaessig.md)
+2. [Perfekt — unregelmäßige Verben](grammatik/02-perfekt-unregelmaessig.md)
